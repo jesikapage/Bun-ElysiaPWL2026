@@ -9,7 +9,7 @@ app.get("/hello/:name", ({ params }) => {
     message: `Hallo ${params.name}!`
   };
 });
-
+        
 app.post("/login", ({ body }) => {
   const { email, password } = body as {
     email: string;
